@@ -18,7 +18,7 @@ So use case(more detail) and features::
 
 
 Possible solutions: 
-- Json parsing, Sql, css, excel 
+- Json parsing, Sql, csv, excel 
 - Several ktf files(switch and handle them via some standardized name, date, and database of the file name)
 - Having conditional branching using the ktf file(Honeybee partially already does this)
 - Visualizing time dependent metadata: Json, HTML, Mermaid, Slow dash, exporting excel 
